@@ -9,7 +9,7 @@
   3. When is the most dangerous time for flu deaths?
   4. How many medical personnel are needed in each state?
 
-     Hypothesis : patients aged 65 and older are more likely to die from influenza compared to other age groups
+  **Hypothesis**: Patients aged 65 and older are more likely to die from influenza compared to other age groups
 
 
 # 2.Tech Stack & Tools
