@@ -27,5 +27,5 @@
 # Strategic Recommendations for Medical Staffing Agency
 1. **Prioritize** medical care for over **65**, especially in **winter**.
 2. **Allocate staff** to small-population states with **high mortality rates(VT, AK, WY, SD, ND)** .
-3.**Prepare staffing** and precautions **before flu season**.
+3. **Prepare staffing** and precautions **before flu season**.
 4. **Reallocate at least 7,000–8,000 providers** nationwide to balance healthcare access for seniors.
