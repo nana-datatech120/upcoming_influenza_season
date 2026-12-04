@@ -19,4 +19,13 @@
 * **Statistical analysis**: Probability distributions, Variance, Standard deviation, Correlation
 
 # 3. Key finding & insights
+* **Who** :Vulnerable groups (aged 65+) face the highest flu mortality.
+* **Where** : Smaller states like Vermont (VT), Alaska(AK), Wyoming(WY), South Dakota (SD), North Dakota(ND) shows disproportionately high mortality rates despite their small population.
+* **When** : Flu deaths peak in **winter** (September to January).
+* **How many** : Based on the provider distribution analysis, at least **7,000–9,000** additional medical staff should be reallocated nationwide to support the 65+ population, including approximately **700 for New York, 3,600 for Louisiana, 1,600 for Missouri, and 1,000 for Utah etc**.
 
+# Strategic Recommendations for Medical Staffing Agency
+1. **Prioritize** medical care for over **65**, especially in **winter**.
+2. **Allocate staff** to small-population states with **high mortality rates(VT, AK, WY, SD, ND)** .
+3.**Prepare staffing** and precautions **before flu season**.
+4. **Reallocate at least 7,000–8,000 providers** nationwide to balance healthcare access for seniors.
