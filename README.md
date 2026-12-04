@@ -13,10 +13,10 @@
 
 
 # 2.Tech Stack & Tools
-**Data visualization**: Tableau, Microsoft Excel (Pivot tables)
-**Data analysis**: frequency table, remove duplicates, descriptive and diagnostic analysis, hypothesis formulation
-**Data integration**: Data mapping, VLOOKUP function
-**Statistical analysis**: probability distributions, variance, standard deviation, correlation
+* **Data visualization**: Tableau, Microsoft Excel (Pivot tables)
+* **Data analysis**: Frequency table, Remove duplicates, Descriptive and diagnostic analysis, Hypothesis formulation
+* **Data integration**: Data mapping, VLOOKUP function
+* **Statistical analysis**: Probability distributions, Variance, Standard deviation, Correlation
 
 # 3. Key finding & insights
 
