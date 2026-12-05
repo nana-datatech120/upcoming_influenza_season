@@ -32,9 +32,9 @@
 
 # 5.Dashboard & Repository Structure
       Interactive Dashboard : https://public.tableau.com:9443/views/UpcomingInfluenzaSeason/FullStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-  |-- data/       #Cleaned CDC & U.S Census Bureau datasets
-  |-- tableau/    # Tableau workbook (.twbx)
-  |-- reports/    # Interim analytical & statistical report
-  |-- README.md   # Project overview
+  -- data/       #Cleaned CDC & U.S Census Bureau datasets
+  -- tableau/    # Tableau workbook (.twbx)
+  -- reports/    # Interim analytical & statistical report
+  -- README.md   # Project overview
    
       
