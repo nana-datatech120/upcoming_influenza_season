@@ -31,7 +31,7 @@
 4. **Reallocate at least 7,000–8,000 providers** nationwide to balance healthcare access for seniors.
 
 # 5.Dashboard & Repository Structure
-      Interactive Dashboard : https://public.tableau.com:9443/views/UpcomingInfluenzaSeason/FullStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+Interactive Dashboard : https://public.tableau.com:9443/views/UpcomingInfluenzaSeason/FullStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
   ```
   ├── data/       #Cleaned CDC & U.S Census Bureau datasets
   ├── tableau/    # Tableau workbook (.twbx)
